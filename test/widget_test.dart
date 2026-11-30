@@ -4,6 +4,7 @@ import 'package:southsea_cinema/constants.dart';
 import 'package:southsea_cinema/main.dart';
 import 'package:southsea_cinema/views/home_view.dart';
 import 'package:southsea_cinema/views/movie_listing.dart';
+import 'package:southsea_cinema/widgets/general_button.dart';
 
 void main() {
   group('App display tests', () {
@@ -16,7 +17,7 @@ void main() {
       expect(find.text(appTitle), findsOneWidget);
       expect(find.byType(ListView), findsOneWidget);
       expect(find.text('The Matrix (1999)'), findsOneWidget);
-      expect(find.byType(ElevatedButton), findsNWidgets(3));
+      expect(find.byType(GeneralButton), findsNWidgets(3));
     });
     testWidgets(
         'tapping a booking button opens MovieListing with selected film',

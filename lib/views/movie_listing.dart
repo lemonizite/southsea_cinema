@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:southsea_cinema/constants.dart';
+import 'package:southsea_cinema/widgets/general_button.dart';
 import 'package:southsea_cinema/widgets/nav_drawer.dart';
 import 'package:southsea_cinema/models/movie.dart';
 
@@ -161,11 +162,8 @@ class _MovieListingState extends State<MovieListing> {
               }
             }),
             const SizedBox(height: 15),
-            ElevatedButton(
-              style: movieAddOrderButtonStyle,
-              onPressed: () => _setBookingMessage(),
-              child: const Text('ADD TO ORDER'),
-            ),
+            GeneralButton(
+                label: 'ADD TO ORDER', onPressed: () => _setBookingMessage()),
             const SizedBox(height: 5),
             Text('(Ticket Quantity: $_ticketQuantity)', style: movieBodyStyle),
             const SizedBox(height: 5),

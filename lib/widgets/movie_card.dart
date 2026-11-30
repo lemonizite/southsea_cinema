@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:southsea_cinema/constants.dart';
 import 'package:southsea_cinema/models/movie.dart';
 import 'package:southsea_cinema/views/movie_listing.dart';
+import 'package:southsea_cinema/widgets/general_button.dart';
 
 class MovieCard extends StatelessWidget {
   final Movie movie;
@@ -77,14 +78,13 @@ class MovieCard extends StatelessWidget {
             SizedBox(
               height: 16,
             ),
-            ElevatedButton(
-              style: movieAddOrderButtonStyle,
+            GeneralButton(
+              label: 'ADD TO ORDER',
               onPressed: () =>
                   Navigator.push(context, MaterialPageRoute(builder: (context) {
                 return MovieListing(movie: movie);
               })),
-              child: const Text('ADD TO ORDER'),
-            ),
+            )
           ],
         ),
       ),

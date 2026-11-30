@@ -27,7 +27,7 @@ const TextStyle movieBodyStyle = TextStyle(
   fontSize: 12,
 );
 
-final ButtonStyle movieAddOrderButtonStyle = ElevatedButton.styleFrom(
+final ButtonStyle generalButtonStyle = ElevatedButton.styleFrom(
   textStyle: const TextStyle(fontSize: 12),
   padding: const EdgeInsets.symmetric(vertical: 0, horizontal: 20),
   backgroundColor: cinemaBrand,
