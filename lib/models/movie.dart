@@ -6,7 +6,7 @@ class Movie {
   final String screeningTime;
   final String posterImagePath;
   final double ticketPrice;
-  // CONSTRUCTOR
+
   const Movie({
     required this.id,
     required this.title,
@@ -16,6 +16,8 @@ class Movie {
     required this.posterImagePath,
     required this.ticketPrice,
   });
-  // METHODS & GETTERS
-  String get formattedPrice => '£${ticketPrice.toStringAsFixed(2)}';
+
+  String get formattedPrice {
+    return '£${ticketPrice.toStringAsFixed(2)}';
+  }
 }

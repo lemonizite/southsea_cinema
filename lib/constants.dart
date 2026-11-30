@@ -17,8 +17,6 @@ const TextStyle cinemaHeaderStyle = TextStyle(
   fontWeight: FontWeight.bold,
 );
 
-//-MOVIE-STYLES-------------------------------------------------
-
 const TextStyle movieHeaderStyle = TextStyle(
   color: cinemaFontWhite,
   fontSize: 20,
@@ -38,8 +36,6 @@ final ButtonStyle movieAddOrderButtonStyle = ElevatedButton.styleFrom(
     borderRadius: BorderRadius.zero,
   ),
 );
-
-//-CARD-STYLES-------------------------------------------------
 
 const TextStyle cardHeaderStyle = TextStyle(
   color: cinemaBackground,

@@ -28,7 +28,6 @@ void main() {
       expect(find.byType(MovieListing), findsOneWidget);
       expect(find.text('The Matrix (1999)'), findsOneWidget);
 
-      // here tap the booking button on this MovieListing page, check feedback
       await tester.tap(find.text('ADD TO ORDER').first);
       await tester.pump();
 
