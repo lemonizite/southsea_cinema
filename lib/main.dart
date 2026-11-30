@@ -21,6 +21,12 @@ class SouthseaCinemaApp extends StatelessWidget {
           primary: cinemaBrand,
           surface: cinemaSurface,
         ),
+        appBarTheme: const AppBarTheme(
+          titleTextStyle: cinemaHeaderStyle,
+          backgroundColor: cinemaSurface,
+          iconTheme: IconThemeData(color: cinemaBrand),
+          elevation: 0,
+        ),
       ),
       initialRoute: '/',
       routes: {
